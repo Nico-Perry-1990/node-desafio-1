@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Copito",
+    "edad": "2 años",
+    "tipo": "pitbull",
+    "color": "negro",
+    "enfermedad": "impulsividad por comer niños"
+  },
+  {
+    "nombre": "Andromeda",
+    "edad": "6 años",
+    "tipo": "gato",
+    "color": "blanco y gris",
+    "enfermedad": "altos niveles en majestuosidad y hermosura"
+  }
+]
